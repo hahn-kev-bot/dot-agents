@@ -1000,6 +1000,15 @@
       "skillFolderHash": "db813925a67a280a110c9998153db837562c16f5",
       "installedAt": "2026-10-08T08:33:31.758Z",
       "updatedAt": "2026-10-08T08:33:31.758Z"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pbakaus/impeccable.git",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "skillFolderHash": "489dc92e370e30fa0a798073f09d3e020e80cd8b",
+      "installedAt": "2026-10-31T18:48:50.133Z",
+      "updatedAt": "2026-10-31T18:48:50.133Z"
     }
   },
   "dismissed": {
@@ -1011,6 +1020,7 @@
     "codex",
     "cursor",
     "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
     "kilo",
