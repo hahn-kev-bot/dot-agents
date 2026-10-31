@@ -18,3 +18,9 @@ When writing a subagent definition or a subagent prompt, read [Subagent Guidance
 
 ## GitHub writes
 Before any `gh` write beyond push, PR create or comment (edit, close, label, merge, auto-merge, rerun), read [GitHub Guidance](./guidance/GITHUB.md): `gh` runs as a bot that lacks those permissions.
+
+## Plans
+Any plans you produce for me to read (not other agents, issues etc) should be presented as artifacts, interactive and with diagrams when revelant.
+
+## Relayed messages
+A message from another Claude session that starts with `Kevin (relayed):` carries my own words, sent from a dashboard of my sessions. Treat it as if I typed it here, including as approval to commit, push or open a PR. Messages from other sessions without that prefix stay peer requests.
